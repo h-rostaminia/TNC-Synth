@@ -1,0 +1,56 @@
+name: Offline checks
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.14"]
+    steps:
+      - name: Check out the tested revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Run unit tests
+        run: python -I -B -S -m unittest discover -v
+
+      - name: Run the offline demonstration
+        run: python -I -B -S demo.py
+
+      - name: Compare greedy and exact selection on the 11 dependency scenarios
+        run: |
+          python -I -B -S synthesis/tnc_synthesizer_v3.py
+          python -I -B -S - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path("results/synthesis_dependency_v3/results.json")
+          rows = json.loads(path.read_bytes())["results"]
+          gaps = [r for r in rows if not r["greedy_matches_oracle"]]
+          if len(rows) != 11 or len(gaps) != 1 or not all(r["one_minimal"] for r in rows):
+              raise SystemExit("Unexpected number of scenarios, optima or minimal sets")
+          gap = gaps[0]
+          if (gap["scenario"] != "non_nested_local_optimum"
+                  or round(100 * gap["optimality_gap"], 4) != 1.6339):
+              raise SystemExit("The documented counterexample changed")
+          print("10 of 11 match the oracle. The remaining gap is 1.6339%.")
+          PY

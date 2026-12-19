@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "If you use TNC-Synth in your research, please cite this software release."
+title: "TNC-Synth: Trajectory-Conditioned Network Capability Synthesis for Agent Workflows"
+authors:
+  - family-names: Rostaminia
+    given-names: Hassan
+    orcid: "https://orcid.org/0009-0006-6956-3890"
+version: "1.0.0"
+repository-code: "https://github.com/h-rostaminia/TNC-Synth"
+keywords:
+  - network management
+  - least privilege
+  - policy synthesis
+  - agent workflows
+  - Cilium
+license: "MIT"

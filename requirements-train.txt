@@ -1,0 +1,4 @@
+# Optional CPU training only. The demo, unit tests and archive replay use the standard library.
+numpy
+scikit-learn
+torch

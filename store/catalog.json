@@ -1,0 +1,122 @@
+{
+  "files": {
+    "protos/demo.proto": "b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884",
+    "release/kubernetes-manifests.yaml": "ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+  },
+  "grpc": {
+    "adservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/adservice:v0.10.7",
+      "interface": "AdService",
+      "methods": [
+        "GetAds"
+      ],
+      "request_MiB": 180,
+      "request_mcpu": 200,
+      "service_port": 9555,
+      "target_port": 9555
+    },
+    "cartservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/cartservice:v0.10.7",
+      "interface": "CartService",
+      "methods": [
+        "AddItem",
+        "GetCart",
+        "EmptyCart"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 200,
+      "service_port": 7070,
+      "target_port": 7070
+    },
+    "checkoutservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/checkoutservice:v0.10.7",
+      "interface": "CheckoutService",
+      "methods": [
+        "PlaceOrder"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 100,
+      "service_port": 5050,
+      "target_port": 5050
+    },
+    "currencyservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/currencyservice:v0.10.7",
+      "interface": "CurrencyService",
+      "methods": [
+        "GetSupportedCurrencies",
+        "Convert"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 100,
+      "service_port": 7000,
+      "target_port": 7000
+    },
+    "emailservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice:v0.10.7",
+      "interface": "EmailService",
+      "methods": [
+        "SendOrderConfirmation"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 100,
+      "service_port": 5000,
+      "target_port": 8080
+    },
+    "paymentservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice:v0.10.7",
+      "interface": "PaymentService",
+      "methods": [
+        "Charge"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 100,
+      "service_port": 50051,
+      "target_port": 50051
+    },
+    "productcatalogservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7",
+      "interface": "ProductCatalogService",
+      "methods": [
+        "ListProducts",
+        "GetProduct",
+        "SearchProducts"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 100,
+      "service_port": 3550,
+      "target_port": 3550
+    },
+    "recommendationservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/recommendationservice:v0.10.7",
+      "interface": "RecommendationService",
+      "methods": [
+        "ListRecommendations"
+      ],
+      "request_MiB": 220,
+      "request_mcpu": 100,
+      "service_port": 8080,
+      "target_port": 8080
+    },
+    "shippingservice": {
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/shippingservice:v0.10.7",
+      "interface": "ShippingService",
+      "methods": [
+        "GetQuote",
+        "ShipOrder"
+      ],
+      "request_MiB": 64,
+      "request_mcpu": 100,
+      "service_port": 50051,
+      "target_port": 50051
+    }
+  },
+  "repo": "https://github.com/GoogleCloudPlatform/microservices-demo",
+  "support": {
+    "redis-cart": {
+      "image": "redis:alpine",
+      "request_MiB": 200,
+      "request_mcpu": 70
+    }
+  },
+  "tag": "v0.10.7"
+}
