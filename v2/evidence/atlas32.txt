@@ -1,0 +1,10 @@
+Step 32 | 51 table checks OK | max probes 5 | max first hit 3 | optimal worst-case queries 5
+Step 32 | generated primary, reverse, exact and smaller core fixture MATCH
+primary | core, Dual and Strict MATCH | calls 2403 | multi 102 | max probes 1 | longest first hit 1 | one-step misses 0
+  conditional Run values MATCH 1022 | last-credit candidates 412 to 408
+reverse | core, Dual and Strict MATCH | calls 2403 | multi 102 | max probes 1 | longest first hit 1 | one-step misses 0
+  conditional Run values MATCH 1022 | last-credit candidates 412 to 408
+exact_tools | core, Dual and Strict MATCH | calls 2403 | multi 766 | max probes 2 | longest first hit 1 | one-step misses 0
+  conditional Run values MATCH 7667 | last-credit candidates 3070 to 3068
+16 refits | both controllers MATCH | max probes 2
+STEP 32 OK | 19 matched comparisons | offline | 68d5c4582daee1ad60f9b29515a1caa89bd1c0fe0835540445161c155f1246b1

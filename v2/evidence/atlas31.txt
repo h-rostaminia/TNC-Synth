@@ -1,0 +1,17 @@
+Step 31 | generated comparisons, hidden tie, signs, source-result gate and core fixture OK
+Atlas | Step 23c input membership and all 19 Step 30 comparisons MATCH
+primary | changes/unused | Dual=1258/74 RunFull=1258/74 Strict=1257/85 StrictRunFull=1257/85
+  Dual vs RunFull | different grants 0/2403 | workflows 0/496 | changed sets at tied score 0
+  unused by workflow: fewer/equal/more 0/496/0 | saved/added 0/0 | smaller core 2/102 multi
+  Dual-Strict +1/-11 | RunFull-StrictRunFull +1/-11 | interaction +0/+0
+reverse | changes/unused | Dual=1258/75 RunFull=1258/75 Strict=1257/85 StrictRunFull=1257/85
+  Dual vs RunFull | different grants 0/2403 | workflows 0/496 | changed sets at tied score 0
+  unused by workflow: fewer/equal/more 0/496/0 | saved/added 0/0 | smaller core 2/102 multi
+  Dual-Strict +1/-10 | RunFull-StrictRunFull +1/-10 | interaction +0/+0
+exact_tools | changes/unused | Dual=1813/464 RunFull=1813/465 Strict=1813/469 StrictRunFull=1813/469
+  Dual vs RunFull | different grants 1/2403 | workflows 1/496 | changed sets at tied score 0
+  unused by workflow: fewer/equal/more 1/495/0 | saved/added 1/0 | smaller core 1/766 multi
+  Dual-Strict +0/-5 | RunFull-StrictRunFull +0/-4 | interaction +0/-1
+16 refits | different grants min/median/max 0 0.0 1 | identical-grant refits 14
+16 refits | unused interaction min/median/max -1 0.0 0
+STEP 31 OK | offline | 331fba12757629083d298be98187d41f34e4360da219eca7d334e4386eec0a8e

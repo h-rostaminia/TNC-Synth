@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -B -m unittest -v
+outdir="/results"
+datadir="/data"
+if [ -n "${TNC_DATA_DIR:-}" ]; then datadir="$TNC_DATA_DIR"; fi
+if [ -n "${TNC_RESULTS_DIR:-}" ]; then outdir="$TNC_RESULTS_DIR"; fi
+args=()
+if [ -f "$datadir/MCP-Atlas.parquet" ]; then
+    args+=(--atlas "$datadir/MCP-Atlas.parquet")
+fi
+if [ -f "$datadir/2021-shuffled-sample-traces-large.csv.gz" ] || [ -f "$datadir/2022-shuffled-sample-traces-large.csv.gz" ]; then
+    args+=(--raw "$datadir")
+elif [ -f "$datadir/2021.jsonl" ] || [ -f "$datadir/2022.jsonl" ]; then
+    args+=(--traces "$datadir")
+fi
+python3 -B run.py "${args[@]}" --output "$outdir/summary.json"
