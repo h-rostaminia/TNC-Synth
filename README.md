@@ -1,5 +1,7 @@
 # TNC-Synth
 
+[![Software DOI 10.5281/zenodo.25874839](https://zenodo.org/badge/DOI/10.5281/zenodo.25874839.svg)](https://doi.org/10.5281/zenodo.25874839)
+
 **Least-Privilege Service Access for Workflows Under Policy Update Budgets**
 
 [Hassan Rostaminia](https://orcid.org/0009-0006-6956-3890) · [Software citation](CITATION.cff) · [Version 2 implementation](v2/) · [Data sources](v2/DATA.md)
