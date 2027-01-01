@@ -1,19 +1,17 @@
 cff-version: 1.2.0
 type: software
-message: "If you use TNC-Synth in your research, please cite this software release."
-title: "TNC-Synth: Trajectory-Conditioned Network Capability Synthesis for Agent Workflows"
+message: "Please cite this release of TNC-Synth if you use it in your research."
+title: "TNC-Synth: Least-Privilege Service Access for Workflows Under Policy Update Budgets"
 authors:
   - family-names: Rostaminia
     given-names: Hassan
     orcid: "https://orcid.org/0009-0006-6956-3890"
-version: "1.0.0"
-doi: "10.5281/zenodo.25431846"
-date-released: 2026-12-19
+version: "2.0.0"
 repository-code: "https://github.com/h-rostaminia/TNC-Synth"
 keywords:
-  - network management
+  - service access
   - least privilege
-  - policy synthesis
-  - agent workflows
-  - Cilium
-license: "MIT"
+  - service computing
+  - workflow management
+  - policy updates
+license: MIT
