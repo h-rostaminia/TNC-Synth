@@ -1,5 +1,7 @@
 # TNC-Synth 2.0.0
 
+[![Software DOI 10.5281/zenodo.25874839](https://zenodo.org/badge/DOI/10.5281/zenodo.25874839.svg)](https://doi.org/10.5281/zenodo.25874839)
+
 **Least-Privilege Service Access for Workflows Under Policy Update Budgets**
 
 Hassan Rostaminia · [ORCID 0009-0006-6956-3890](https://orcid.org/0009-0006-6956-3890)
@@ -61,6 +63,6 @@ Early experiments used numbered project scripts. This standalone package impleme
 
 ## Citation and license
 
-Please use [CITATION.cff](CITATION.cff). The prior [v1.0.0 release](https://github.com/h-rostaminia/TNC-Synth/tree/v1.0.0) is a separate implementation. Its archival identifier belongs to that version.
+Hassan Rostaminia. *TNC-Synth: Least-Privilege Service Access for Workflows Under Policy Update Budgets*, version 2.0.0. Zenodo. [10.5281/zenodo.25874839](https://doi.org/10.5281/zenodo.25874839). See [CITATION.cff](CITATION.cff). The prior [v1.0.0 release](https://github.com/h-rostaminia/TNC-Synth/tree/v1.0.0) is a separate implementation. Its archival identifier belongs to that version.
 
 The code is licensed under the [MIT License](LICENSE). Data remain subject to their source terms.
